@@ -1,0 +1,6 @@
+@MCPPlayground_HostAddress = http://localhost:5082
+
+GET {{MCPPlayground_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

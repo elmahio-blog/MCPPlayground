@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "dgSpecHash": "953KGbBSbhY=",
+  "success": true,
+  "projectFilePath": "D:\\Elmah.io\\MCPPlayground\\MCPPlayground\\MCPPlayground.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\aliha\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.0\\microsoft.aspnetcore.openapi.10.0.0.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\microsoft.extensions.ai.abstractions\\10.8.3\\microsoft.extensions.ai.abstractions.10.8.3.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\modelcontextprotocol\\2.0.0\\modelcontextprotocol.2.0.0.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\modelcontextprotocol.aspnetcore\\2.0.0\\modelcontextprotocol.aspnetcore.2.0.0.nupkg.sha512",
+    "C:\\Users\\aliha\\.nuget\\packages\\modelcontextprotocol.core\\2.0.0\\modelcontextprotocol.core.2.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'Microsoft.OpenApi' 2.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
+      "projectPath": "D:\\Elmah.io\\MCPPlayground\\MCPPlayground\\MCPPlayground.csproj",
+      "warningLevel": 1,
+      "filePath": "D:\\Elmah.io\\MCPPlayground\\MCPPlayground\\MCPPlayground.csproj",
+      "libraryId": "Microsoft.OpenApi",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
